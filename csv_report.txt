@@ -1,0 +1,4 @@
+  5 /home/kamandapeter/day3-linux/data/owners.csv
+  4 /home/kamandapeter/day3-linux/data/animals.csv
+  3 /home/kamandapeter/day3-linux/data/medications.csv
+ 12 total
